@@ -34,7 +34,8 @@ npm run dev
 npm run lint
 npx tsc --noEmit
 npm run build
-npm test
+npm run test:backup-schedule
+npm run check:secrets
 ```
 
 具体脚本以 `package.json` 为准；部分环境检查脚本要求 Python 3。
